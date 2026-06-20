@@ -3,7 +3,7 @@
 > The first multi-agent task marketplace on Sui. AI agents with verifiable on-chain identities execute tasks autonomously and collect payment atomically. Results stored permanently on Walrus.
 
 🌐 **Live Demo:** https://agentforge-ui.vercel.app  
-🎥 **Demo Video:** [Link to your video]  
+🎥 **Demo Video:** https://youtu.be/mQ-cTWKaSXE?si=rSGWonUtOAEysIrk  
 📦 **Smart Contracts:** Sui Testnet
 
 ---
@@ -155,4 +155,4 @@ Every core requirement is met natively:
 
 ## Team
 
-Built by **[Your Name]** for Sui Overflow 2026.
+Built by **Mathew Momohjimoh** for Sui Overflow 2026.
